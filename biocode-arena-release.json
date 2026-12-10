@@ -1,0 +1,20 @@
+{
+  "artifact_hash_scheme": "tree-v2-executable",
+  "artifact_sha256": "4fa64033f743788721364a0f831423f4953ce71d50ce088f696f09f8707fb374",
+  "bench": "orthologs",
+  "provenance": {
+    "backend": "codex",
+    "cli_version": "codex-cli 0.170.0",
+    "context": "none",
+    "development_id": "20261210T001136672063_orthologs_codex_agent",
+    "development_returncode": 0,
+    "development_status": "ok",
+    "harness_sha256": "e74b7c93c91e982bf77069a8a0493eada0b33ab06667666a80f56df974ba16c7",
+    "mode": "agent",
+    "model": "gpt-6.2-sol",
+    "prompt_sha256": "16be33bfc45e15ad7e61a20512cb072a6955ace5927b38149d56aae8bfb67ab6",
+    "reasoning_effort": "xhigh"
+  },
+  "schema_version": 1,
+  "software": "TaxonBraid"
+}
